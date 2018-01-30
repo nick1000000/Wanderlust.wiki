@@ -1,5 +1,5 @@
 ### Complete Documentation
-Read the complete documentation [here](https://github.com/nick1000000/Wanderlust/tree/master/Documentation)
+Read the complete documentation [here](https://github.com/nick1000000/Wanderlust/tree/master/Documentation).
 
 ***
 
